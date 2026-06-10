@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:var(--font-poppins),sans-serif; background:#fff; color:#333; transition:background 0.3s,color 0.3s; }
+.dark body, html.dark body { background:#111827; color:#e5e7eb; }
+
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:#fdf2f8; }
+::-webkit-scrollbar-thumb { background:#FF74B1; border-radius:3px; }
+
+.gradient-text {
+  background:linear-gradient(135deg,#FF74B1 0%,#FF9ECB 40%,#FF74B1 60%,#E8559A 100%);
+  background-size:200% auto; -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent;
+}
+.glass { backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+.blob { border-radius:60% 40% 30% 70%/60% 30% 70% 40%; }
+
+.menu-card { transition:transform 0.3s,box-shadow 0.3s; }
+.menu-card:hover { transform:translateY(-8px); box-shadow:0 16px 32px rgba(255,116,177,0.15); }
+.promo-card { transition:transform 0.3s,box-shadow 0.3s; }
+.promo-card:hover { transform:scale(1.02); box-shadow:0 12px 28px rgba(255,116,177,0.2); }
+.review-card { transition:transform 0.25s; }
+.review-card:hover { transform:translateY(-4px); }
+
+.page-enter { animation:fade-in-up 0.5s ease-out forwards; }
+@keyframes fade-in-up { 0%{opacity:0;transform:translateY(20px)} 100%{opacity:1;transform:translateY(0)} }
+
+.marquee-track { display:inline-block; animation:marquee-scroll 20s linear infinite; }
+@keyframes marquee-scroll { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+.falling-petal { animation:petal-fall linear infinite; }
+@keyframes petal-fall {
+  0% { transform:translateY(-60px) rotate(0deg); opacity:0; }
+  10% { opacity:0.6; }
+  90% { opacity:0.4; }
+  100% { transform:translateY(100vh) rotate(360deg); opacity:0; }
+}
+
+.perspective-container { perspective:1000px; }
+.card-3d { transform-style:preserve-3d; transition:transform 0.4s; }
+.card-3d:hover { transform:rotateY(5deg) rotateX(3deg) scale(1.03); }
+.isometric { transform:rotateX(55deg) rotateZ(-45deg); transform-style:preserve-3d; }
+.building-3d { transform-style:preserve-3d; transition:transform 0.3s; }
+.building-3d:hover { transform:translateZ(20px); }
