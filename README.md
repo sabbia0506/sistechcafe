@@ -76,7 +76,7 @@ npm run dev
 
 ## Level Breakdown
 
-### Level 0 — Project Setup
+### Level 0 Project Setup
 Initialized a **Next.js 14** project with the App Router, TypeScript, and Tailwind CSS. Configured the development environment including ESLint, PostCSS, and custom Tailwind theme with the Sistech Cafe color palette (`#FF74B1` primary pink, `#FFF0F6` soft pink, `#333333` dark).
 
 ### Level 1 Navbar
