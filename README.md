@@ -181,7 +181,7 @@ Implemented **file-based routing** using Next.js App Router:
 
 ## About Sistech Cafe
 
-Sistech Cafe was born from the initiative of extraordinary women at **RISTEK Fasilkom UI**, an organization that serves as a Tech Talent Incubator and IT Products & Projects Accelerator. **SISTECH (Sisters in Tech)** is a program under RISTEK UI, fully run by women. From this program, Sistech Cafe emerged — a coffee shop that carries the spirit of women empowerment and self-built technology, focused on delivering quality coffee from the finest Indonesian beans.
+Sistech Cafe was born from the initiative of extraordinary women at **RISTEK Fasilkom UI**, an organization that serves as a Tech Talent Incubator and IT Products & Projects Accelerator. **SISTECH (Sisters in Tech)** is a program under RISTEK UI, fully run by women. From this program, Sistech Cafe emerged a coffee shop that carries the spirit of women empowerment and self-built technology, focused on delivering quality coffee from the finest Indonesian beans.
 
 ---
 
